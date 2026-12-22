@@ -1,0 +1,9 @@
+[bronze] dataset ferrous-plating-517800-i8.bronze: criando se não existir...
+[bronze] uf: tabela externa criada | job 54a6f69f-93bc-4144-8ba4-18c6d371d89d
+[bronze] municipio: tabela externa criada | job d8fcdb95-38f3-48eb-8075-fddc2d68cde2
+[bronze] alunos: tabela externa criada | job db8b5ce6-2fda-48b3-9cc6-8e6d520ada9e
+[bronze] meta_alfabetizacao_brasil: tabela externa criada | job ec18a397-501b-4b9a-8c17-3353346216cb
+[bronze] meta_alfabetizacao_uf: tabela externa criada | job 71399272-8c4e-444d-ab88-e7c636dcc61b
+[bronze] meta_alfabetizacao_municipio: tabela externa criada | job 82bfad35-e290-4941-8fd8-ded3e46bc5ac
+[bronze] dicionario: tabela externa criada | job fc67b8e1-132d-47cd-9504-d71476c1500d
+[bronze] 7 tabelas externas prontas.
